@@ -4,30 +4,133 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abdelrahman Saleh</title>
-
-  <!-- Styling libraries (same ones your friend uses) -->
+  <meta name="description" content="Cybersecurity-focused IT professional in New York. Builder, gamer, collector.">
+  <meta property="og:title" content="Abdelrahman Saleh">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-
-  <!-- Your own styles -->
   <style>
-    body { background: #fafafa; color: #222; padding-top: 10vh; }
-    a { color: #222; text-decoration: underline; }
-    a:hover { color: #888; }
-    h4 { color: #888; margin-top: 3rem; }
+    body { background: #fafafa; color: #222; padding: 10vh 0 6vh; }
+    .container { max-width: 760px; }
+    a { color: #222; text-decoration-color: #3b82f6; text-underline-offset: 3px; }
+    a:hover { color: #3b82f6; }
+    h1 { margin-bottom: 0.4rem; }
+    .city { color: #888; font-size: 1.6rem; margin-bottom: 2.5rem; }
+    .intro { font-size: 2.1rem; line-height: 1.55; }
+    h4 { color: #888; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; margin-top: 5rem; margin-bottom: 1.8rem; }
+    .item { margin-bottom: 2.6rem; }
+    .item h5 { margin-bottom: 0.2rem; font-weight: 600; }
+    .item p { color: #555; margin-bottom: 0.4rem; }
+    .meta { font-size: 1.2rem; color: #999; text-transform: uppercase; letter-spacing: 1px; }
+    .status { color: #3b82f6; }
+    .skills span { display: inline-block; border: 1px solid #ddd; border-radius: 4px; padding: 0.2rem 1rem; margin: 0 0.6rem 0.8rem 0; fon
+t-size: 1.4rem; color: #444; }
+    .links a { margin-right: 2rem; }
+    footer { margin-top: 6rem; color: #aaa; font-size: 1.3rem; }
   </style>
 </head>
 <body>
-  <div class="container animate__animated animate__fadeIn">
-    <h1>Abdelrahman Saleh</h1>
-    <p>Your one-line intro goes here.</p>
+  <div class="container">
 
-    <h4>Currently</h4>
-    <p>Founder, [Your Company]</p>
+    <!-- INTRO -->
+    <div class="animate__animated animate__fadeIn">
+      <h1>Abdelrahman Saleh</h1>
+      <p class="city">New York, NY</p>
+      <p class="intro">
+        I got into cybersecurity because of a Game Boy Advance game. Megaman Battle Network made
+        networks feel like worlds you could jack into, defend, and explore. Years later, protecting
+        them is my job, and building things is how I spend the rest of my time.
+      </p>
+    </div>
 
-    <h4>Links</h4>
-    <p><a href="https://github.com/du1ab">GitHub</a></p>
-    <p><a href="mailto:you@example.com">Email</a></p>
+    <!-- ABOUT -->
+    <div class="animate__animated animate__fadeIn animate__delay-1s">
+      <h4>About</h4>
+      <p>
+        I'm a cybersecurity-focused IT professional with 5 years of experience in endpoint security,
+        identity and access management, and network monitoring. I hold a B.S. in Cyber Security
+        from the University at Albany, with a minor in Computer Science.
+      </p>
+      <p>
+        Outside of work you'll find me playing video games, reading anything from the DC Universe,
+        or adding to my Pokémon card collection.
+      </p>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="animate__animated animate__fadeIn animate__delay-1s">
+      <h4>Experience</h4>
+
+      <div class="item">
+        <h5>Barnes &amp; Noble</h5>
+        <p>Senior IT Support Technician. Kept 600+ stores and 700+ users secure and online.
+           Cut phishing and password incidents by 45% with security audits and awareness training,
+           and network outages by 77% with proactive Cisco/Meraki monitoring.</p>
+        <span class="meta">2023 – 2026</span>
+      </div>
+
+      <div class="item">
+        <h5>Zones, Inc.</h5>
+        <p>Office 365 Concierge Ambassador. Supported enterprise clients across Exchange Online,
+           SharePoint, Teams and Azure AD, resolving 95% of issues within the 24-hour SLA.</p>
+        <span class="meta">2021 – 2023</span>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="animate__animated animate__fadeIn animate__delay-2s">
+      <h4>Projects</h4>
+
+      <div class="item">
+        <h5>Home SOC Lab</h5>
+        <p>A security operations center on a Raspberry Pi 5. Suricata watches network traffic,
+           Pi-hole filters DNS, and everything feeds into a Wazuh SIEM, where I build detections
+           for attacks like port scans and SSH brute force.</p>
+        <span class="meta">Raspberry Pi · Suricata · Wazuh · Pi-hole · <span class="status">In progress</span></span>
+      </div>
+
+      <div class="item">
+        <h5>TryHackMe</h5>
+        <p>45+ hands-on labs covering SOC operations, network traffic analysis with Wireshark and
+           Tcpdump, Nmap, Metasploit, Active Directory, and real CVEs like Moniker Link (CVE-2024-21413).</p>
+        <span class="meta">Ongoing</span>
+      </div>
+    </div>
+
+    <!-- FUTURE -->
+    <div class="animate__animated animate__fadeIn animate__delay-2s">
+      <h4>Coming next</h4>
+
+      <div class="item">
+        <h5>A software startup</h5>
+        <p>I'm building a company that makes technology simpler for small business owners.
+           More to share soon.</p>
+        <span class="meta"><span class="status">In stealth</span></span>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="animate__animated animate__fadeIn animate__delay-2s">
+      <h4>Toolkit</h4>
+      <div class="skills">
+        <span>Wireshark</span><span>Tcpdump</span><span>Nmap</span><span>Linux</span>
+        <span>PowerShell</span><span>Active Directory</span><span>Azure AD</span>
+        <span>Office 365</span><span>Cisco / Meraki</span><span>Windows Server</span>
+        <span>Security Audits</span><span>ISO 27001</span>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="animate__animated animate__fadeIn animate__delay-3s">
+      <h4>Contact</h4>
+      <p class="links">
+        <a href="mailto:Abdelrahmansaleh1@proton.me">Email</a>
+        <a href="https://github.com/du1ab" target="_blank">GitHub</a>
+        <!-- <a href="YOUR LINKEDIN URL" target="_blank">LinkedIn</a> -->
+      </p>
+    </div>
+
+    <footer>Jack in. Execute.</footer>
+
   </div>
 </body>
 </html>
