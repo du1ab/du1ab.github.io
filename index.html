@@ -11,59 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root { --accent: #2f7df6; --muted: #8a8a8a; }
-    body { font-family: 'Space Grotesk', sans-serif; }
-    h1, summary, .meta, .city, footer { font-family: 'JetBrains Mono', monospace; }
-    h1 { font-weight: 700; letter-spacing: -1.5px; }
-    summary { font-size: 2.4rem !important; }
-    body { background: #eaf2fb; color: #222; padding: 12vh 0 6vh; }
-    .container { max-width: 720px; }
-    a { color: #222; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
-    a:hover { color: var(--accent); }
-
-    /* Header */
-    h1 { margin-bottom: 0.3rem; }
-    .city { color: var(--muted); font-size: 1.6rem; margin-bottom: 2.5rem; }
-    .intro { font-size: 2rem; line-height: 1.6; margin-bottom: 5rem; }
-
-    /* Clickable section titles */
-    details { border-top: 1px solid #e6e6e6; }
-    details:last-of-type { border-bottom: 1px solid #e6e6e6; }
-    summary {
-      list-style: none; cursor: pointer; padding: 1.8rem 0;
-      font-size: 2.8rem; font-weight: 300; letter-spacing: -0.5px;
-      display: flex; justify-content: space-between; align-items: center;
-      transition: color .2s, padding-left .2s;
-    }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; font-size: 2.4rem; color: var(--muted); transition: transform .25s; }
-    details[open] summary::after { transform: rotate(45deg); color: var(--accent); }
-    summary:hover { color: var(--accent); padding-left: 0.6rem; }
-    .panel { padding: 0.5rem 0 2.5rem; animation: reveal .45s ease; }
-    @keyframes reveal { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
-
-    /* Entries with logos */
-    .entry { display: flex; gap: 1.6rem; align-items: flex-start; margin-bottom: 2.4rem; }
-    .entry > a.logo-link { flex-shrink: 0; text-decoration: none; }
-    .logo { width: 40px; height: 40px; border-radius: 8px; background: #fff; padding: 6px;
-            box-shadow: 0 1px 3px rgba(0,0,0,.12); transition: transform .2s; }
-    .entry > a.logo-link:hover .logo { transform: scale(1.1); }
-    .entry h5 { font-size: 1.9rem; font-weight: 600; margin: 0 0 0.2rem; }
-    .entry p { color: #555; margin-bottom: 0.4rem; }
-    .meta { font-size: 1.2rem; color: #999; text-transform: uppercase; letter-spacing: 1px; }
-    .status { color: var(--accent); }
-
-    /* Small logo chips (tools, interests, contact) */
-    .chips { display: flex; flex-wrap: wrap; gap: 0.9rem; }
-    .chip { display: inline-flex; align-items: center; gap: 0.7rem; padding: 0.5rem 1.2rem;
-            border: 1px solid #ddd; border-radius: 999px; background: #fff; font-size: 1.4rem;
-            color: #333; text-decoration: none; transition: border-color .2s, transform .2s; }
-    a.chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
-    .chip img { width: 18px; height: 18px; }
-
-    footer { margin-top: 6rem; color: #b5b5b5; font-size: 1.3rem; }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="container">
@@ -114,7 +62,7 @@
               <p>Senior IT Support Technician. Kept 600+ stores and 700+ users secure and online.
                  Cut phishing and password incidents by 45% with security audits and awareness training,
                  and network outages by 77% with proactive Cisco/Meraki monitoring.</p>
-              <span class="meta">2023 – 2026</span>
+              <span class="meta">2023 â€“ 2026</span>
             </div>
           </div>
           <div class="entry">
@@ -125,7 +73,7 @@
               <h5><a href="https://www.zones.com" target="_blank">Zones, Inc.</a></h5>
               <p>Office 365 Concierge Ambassador. Supported enterprise clients across Exchange Online,
                  SharePoint, Teams and Azure AD, resolving 95% of issues within the 24-hour SLA.</p>
-              <span class="meta">2021 – 2023</span>
+              <span class="meta">2021 â€“ 2023</span>
             </div>
           </div>
         </div>
@@ -205,11 +153,11 @@
       <details>
         <summary>Interests</summary>
         <div class="panel">
-          <p>When I'm not working, I'm gaming, catching up on the DC Universe, or hunting for Pokémon cards.</p>
+          <p>When I'm not working, I'm gaming, catching up on the DC Universe, or hunting for PokÃ©mon cards.</p>
           <div class="chips">
             <a class="chip" href="https://www.megaman.capcom.com" target="_blank"><img src="https://www.google.com/s2/favicons?domain=capcom.com&sz=64" alt="">Megaman Battle Network</a>
             <a class="chip" href="https://www.dc.com" target="_blank"><img src="https://www.google.com/s2/favicons?domain=dc.com&sz=64" alt="">DC Universe</a>
-            <a class="chip" href="https://www.pokemon.com/us/pokemon-tcg" target="_blank"><img src="https://www.google.com/s2/favicons?domain=pokemon.com&sz=64" alt="">Pokémon TCG</a>
+            <a class="chip" href="https://www.pokemon.com/us/pokemon-tcg" target="_blank"><img src="https://www.google.com/s2/favicons?domain=pokemon.com&sz=64" alt="">PokÃ©mon TCG</a>
           </div>
         </div>
       </details>
